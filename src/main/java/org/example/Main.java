@@ -19,8 +19,11 @@ public class Main {
 //        day4.execute();
 //        System.out.println("Total instructions: " + day4.instructions);
 
-        Day4Part2 day4 = new Day4Part2();
-        day4.execute();
-        System.out.println("Total instructions: " + day4.instructions);
+//        Day4Part2 day4 = new Day4Part2();
+//        day4.execute();
+//        System.out.println("Total instructions: " + day4.instructions);
+
+        Day5 day5 = new Day5();
+        day5.execute();
     }
 }
